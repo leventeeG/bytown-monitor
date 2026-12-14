@@ -1,0 +1,2 @@
+Q1: Its fine in a lab because it shows failures fast. Its a bad idea in production because a brief network glitch would raise a false alert and cause alert fatigue.
+Q2: Only the target container was stopped, so both services failed from one cause, which shows that dependent alerts should be linked so one root problem does not send many alerts.
